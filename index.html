@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=h1, initial-scale=1.0">
+    <title>Coursera Parser</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            margin: 0;
+            align-items: stretch;
+            justify-content: flex-start;
+            gap: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            padding: 0;
+        }
+
+        textarea {
+            resize: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Coursera Parser</h1>
+    <label for="htmlString">HTML String from Coursera page</label>
+    <textarea name="htmlString" id="htmlString" size="auto" rows="20"></textarea>
+    <button id="parseButton">
+        Parse
+    </button>
+    <script src="./main.js"></script>
+</body>
+
+</html>
